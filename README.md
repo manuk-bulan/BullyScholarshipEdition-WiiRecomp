@@ -17,6 +17,6 @@ Write in the **[Telegram group](https://t.me/manukbulanallmoddingameconsole)** o
 
 ## Credits and license
 
-Code by **manuk-bulan**, **shiinobu** and **DeZer04**, built with **WiiCompiled** and **Aurora**. License: [GPL-3.0](LICENSE). Other parts: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Code by [**manuk-bulan**](https://github.com/manuk-bulan), [**shiinobu**](https://github.com/shiinobu) and [**DeZer04**](https://github.com/DeZer04), built with **WiiCompiled** and **Aurora**. License: [GPL-3.0](LICENSE). Other parts: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 This is a non-commercial fan project. It is not affiliated with or endorsed by Rockstar Games, Take-Two Interactive or Nintendo. *Bully: Scholarship Edition* and its trademarks belong to their owners.
