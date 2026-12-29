@@ -74,7 +74,7 @@ Then pick it in the Skin Selector or the Vehicle Spawner, in the tab **GTA Mods*
 
 ## Report a problem
 
-Open an issue and say what you were doing. On Android, add the files from `/sdcard/BullyWii/Logs/<start time>/`.
+Write in the **[Telegram group](https://t.me/manukbulanallmoddingameconsole)** or open an issue, and say what you were doing. On Android, add the files from `/sdcard/BullyWii/Logs/<start time>/`.
 
 ## Credits and license
 
